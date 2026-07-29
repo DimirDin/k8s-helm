@@ -1,0 +1,13 @@
+releaseVersion: "v1.0"
+
+frontend:
+  replicaCount: 1
+  image:
+    repository: nginx
+    tag: "1.25.4"
+
+backend:
+  replicaCount: 1
+  image:
+    repository: wbitt/network-multitool
+    tag: "latest"

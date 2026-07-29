@@ -1,0 +1,13 @@
+releaseVersion: "v3.0"
+
+frontend:
+  replicaCount: 1
+  image:
+    repository: nginx
+    tag: "alpine"
+
+backend:
+  replicaCount: 1
+  image:
+    repository: wbitt/network-multitool
+    tag: "latest"

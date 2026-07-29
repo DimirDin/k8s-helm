@@ -1,0 +1,25 @@
+# Default values for my-app.
+releaseVersion: "default"
+
+frontend:
+  replicaCount: 1
+  image:
+    repository: nginx
+    tag: "1.25.4"
+    pullPolicy: IfNotPresent
+  service:
+    type: ClusterIP
+    port: 80
+
+backend:
+  replicaCount: 1
+  image:
+    repository: wbitt/network-multitool
+    tag: "latest"
+    pullPolicy: IfNotPresent
+  env:
+    httpPort: "8080"
+    httpsPort: "11443"
+  service:
+    type: ClusterIP
+    port: 8080
